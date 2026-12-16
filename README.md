@@ -28,11 +28,6 @@ This is live, at-a-glance status only. Alerting and history belong to a separate
 
 Node isn't used. OPNsense's package repository doesn't carry it, and the firewall shouldn't depend on it.
 
-## Prior art
-
-- [prsws/hldashboard](https://github.com/prsws/hldashboard): v1, a standalone nginx + PHP + htmx page with a hardcoded host list.
-- [prsws/hld2](https://github.com/prsws/hld2): v2, the first attempt as an OPNsense plugin, built with GitHub Spec Kit. Host status monitoring shipped as 0.1.0. The firewall self-status work was parked on its branch when the project moved here.
-
 ## License
 
 [MIT](LICENSE)
